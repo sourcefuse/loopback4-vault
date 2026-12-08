@@ -4,3 +4,4 @@ coverage/
 
 .eslintrc.js
 commitlint.config.js
+src/release_notes/
