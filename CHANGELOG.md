@@ -1,3 +1,88 @@
+## Release [v10.0.0](https://github.com/sourcefuse/loopback4-vault/compare/v9.0.0..v10.0.0) December 14, 2026
+Welcome to the December 14, 2026 release of @sourceloop/vault. There are many updates in this version that we hope you will like, the key highlights include:
+
+  - [](https://github.com/sourcefuse/loopback4-vault/issues/) :- [chore(deps): compile with typescript 7 and support node 26 ](https://github.com/sourcefuse/loopback4-vault/commit/a2882b9bb8d6d9afaf7a79b26e4822e2b35f0d47) was commited on December 8, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - move dev tooling to @loopback/build 13, eslint-config 17, testlab 9,
+      
+      - @types/node 22 and typescript-eslint ~8.72.2. lb-tsc compiles with typescript 7
+      
+      - (@typescript/native) and typescript is aliased to the typescript 6 api for
+      
+      - eslint.
+      
+      - add node 26 to engines and the ci matrix. runtime stays on loopback 7.
+      
+      - add src/release_notes/ to .eslintignore, since typescript-eslint 8 fails to
+      
+      - parse js files outside the ts project. no source changes.
+      
+      - GH-222
+      
+      - BREAKING CHANGE: Yes
+      
+  
+  - [](https://github.com/sourcefuse/loopback4-vault/issues/) :- [fix(deps): bump node-forge to 1.4.3 and patch high/critical vulnerabilities ](https://github.com/sourcefuse/loopback4-vault/commit/d4d633f1cb62a273a1deaf630229ecc2864853c5) was commited on November 12, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - * fix(deps): bump node-forge to 1.4.3 and patch high/critical vulnerabilities
+      
+      - - bump node-forge to 1.4.3 for CVE-2026-125335 via npm audit fix
+      
+      - - add an override pinning axios to 1.21.1
+      
+      - - add an override for rate-limit-mongo &gt; underscore
+      
+      - - scope openapi-typescript &gt; undici to ^6.29.1
+      
+      - - pin postman-request to 2.88.1-postman.49
+      
+      - GH-217
+      
+      - * fix(deps): sync package-lock for npm ci in ci
+      
+      - - regenerate package-lock with npm 10 so nested optional entries under inquirer
+      
+      - stay in the lock
+      
+      - - fixes npm ci failing on the CI runners with missing @types/node and
+      
+      - undici-types entries
+      
+  
+  - [](https://github.com/sourcefuse/loopback4-vault/issues/202) :- [fix(ci-cd): bump github actions to node 24 runtimes ](https://github.com/sourcefuse/loopback4-vault/commit/eee7b679e40b6405ca04f82e59fd9f7407ceff66) was commited on August 19, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - - bump actions/checkout from v4 to v5 in main.yaml, release.yaml,
+      
+      - sync-docs.yaml
+      
+      -  and trivy.yaml
+      
+      - - bump actions/setup-node from v4 to v5 in main.yaml and release.yaml
+      
+      - - set node-version from &#39;22&#39; to &#39;24&#39; in release.yaml
+      
+      - - drop the stale &#34;UPDATED to v4&#34; comment on the setup-node step in release.yaml
+      
+      - - leave the main.yaml test matrix at [&#39;22&#39;, &#39;24&#39;] to keep the range that
+      
+      -  engines.node declares
+      
+      - - leave the SHA-pinned aquasecurity/trivy-action in trivy.yaml unchanged
+      
+      - actions/checkout@v4 and actions/setup-node@v4 declare using: node20, which 
+      
+      - triggers the &#34;Node.js 20 is deprecated&#34; annotation on every workflow run. The 
+      
+      - v5 majors of both declare using: node24. Node 24 is already a supported runtime 
+      
+      - per the &#34;22 || 24&#34; engines range in package.json.
+      
+      - GH-202
+      
+  
+Clink on the above links to understand the changes in detail.
+  ___
+
 ## Release [v9.0.0](https://github.com/sourcefuse/loopback4-vault/compare/v8.1.0..v9.0.0) June 16, 2026
 Welcome to the June 16, 2026 release of @sourceloop/vault. There are many updates in this version that we hope you will like, the key highlights include:
 
