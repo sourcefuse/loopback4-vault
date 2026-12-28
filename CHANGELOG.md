@@ -1,3 +1,36 @@
+## Release [v11.0.0](https://github.com/sourcefuse/loopback4-vault/compare/v10.0.0..v11.0.0) December 28, 2026
+Welcome to the December 28, 2026 release of @sourceloop/vault. There are many updates in this version that we hope you will like, the key highlights include:
+
+  - [](https://github.com/sourcefuse/loopback4-vault/issues/) :- [fix(deps): move to @sourceloop/core 22 and loopback 8 to fix mongodb cve ](https://github.com/sourcefuse/loopback4-vault/commit/f8b3f552937899f830248e6df0b1fbcddb3605ba) was commited on December 28, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - - mongodb 3.7.4 is affected by CVE-2026-126837. it came in through the rate
+      
+      - limiter in
+      
+      -  @sourceloop/core 20, and core 22 brings one that uses mongodb 7
+      
+      - - core 22 needs loopback 8, so @loopback/core 8, boot 9 and rest 16 move with
+      
+      - it
+      
+      - - override @loopback/core to our own version, because boot 9 and rest 16 still
+      
+      - declare a
+      
+      -  peer on core 7 and npm install fails without it
+      
+      - - relock cross-spawn and ws for their open cves
+      
+      - GH-228
+      
+      - BREAKING CHANGE: requires LoopBack 8 (@loopback/core 8) and @sourceloop/core
+      
+      - 22.
+      
+  
+Clink on the above links to understand the changes in detail.
+  ___
+
 ## Release [v10.0.0](https://github.com/sourcefuse/loopback4-vault/compare/v9.0.0..v10.0.0) December 14, 2026
 Welcome to the December 14, 2026 release of @sourceloop/vault. There are many updates in this version that we hope you will like, the key highlights include:
 
